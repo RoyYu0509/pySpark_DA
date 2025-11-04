@@ -1,4 +1,5 @@
 # PySpark DA Project
+<img width="1280" height="542" alt="image" src="https://github.com/user-attachments/assets/e756e5a0-aa3c-4f5d-9368-af9eb6c6c0ec" />
 
 This repo contians the two notebooks for replicating the data modelling experiments on the geosceince data. 
 See **Distributed Weather Forecasting Using Apache Spark MLlib** for a more detailed report.
